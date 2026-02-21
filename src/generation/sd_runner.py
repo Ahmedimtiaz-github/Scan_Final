@@ -47,9 +47,18 @@ class StableDiffusionRunner:
 
     def __init__(
         self,
-        model_id="runwayml/stable-diffusion-v1-5",
-        controlnet_id="lllyasviel/sd-controlnet-depth"
+        model_id=None,
+        controlnet_id=None
     ):
+        # Default to local models if they exist
+        if model_id is None:
+            local_sd = os.path.join("models", "stable-diffusion-v1-5")
+            model_id = local_sd if os.path.isdir(local_sd) else "runwayml/stable-diffusion-v1-5"
+        
+        if controlnet_id is None:
+            local_cn = os.path.join("models", "sd-controlnet-depth")
+            controlnet_id = local_cn if os.path.isdir(local_cn) else "lllyasviel/sd-controlnet-depth"
+
         self.device = "cpu"
         set_cpu_optimizations()
 

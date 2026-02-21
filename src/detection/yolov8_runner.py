@@ -4,7 +4,10 @@ import json
 
 
 class YOLOv8Runner:
-    def __init__(self, model_name="yolov8n.pt"):
+    def __init__(self, model_name=None):
+        if model_name is None:
+            local_yolo = os.path.join("models", "yolov8n.pt")
+            model_name = local_yolo if os.path.exists(local_yolo) else "yolov8n.pt"
         """
         model_name:
         - yolov8n.pt  (nano, fastest CPU)

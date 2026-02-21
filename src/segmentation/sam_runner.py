@@ -6,7 +6,10 @@ from segment_anything import sam_model_registry, SamPredictor
 
 
 class SAMRunner:
-    def __init__(self, checkpoint_path="sam_vit_b_01ec64.pth", model_type="vit_b"):
+    def __init__(self, checkpoint_path=None, model_type="vit_b"):
+        if checkpoint_path is None:
+            local_sam = os.path.join("models", "sam_vit_b_01ec64.pth")
+            checkpoint_path = local_sam if os.path.exists(local_sam) else "sam_vit_b_01ec64.pth"
         """
         model_type:
         - vit_b (recommended for CPU)
