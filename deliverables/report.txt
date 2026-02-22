@@ -1,0 +1,34 @@
+# Scan Integration Report - CPU Pipeline
+Date: 2026-02-22
+Branch: feature/integration-complete
+Environment: Windows, Python 3.13.1, PyTorch 2.10.0+cpu
+
+## Execution Summary
+The end-to-end integration pipeline was successfully executed on CPU using the 'fast' preset. 
+This pipeline wires MiDaS (depth), YOLOv8 (detection), SAM (segmentation), and Stable Diffusion v1.5 with ControlNet Depth.
+
+### Timings
+- Total Pipeline Time: 6880.6 seconds (~1 hour 55 mins)
+- Perception Phase: 29.9 seconds
+  - MiDaS: 9.0s
+  - YOLO: 1.1s
+- Generation Phase: 6702.7 seconds (~1 hour 52 mins)
+
+### Infrastructure
+- CPU: AMD/Intel (approx 1 core avg usage observed, 3 threads configured)
+- Memory Peak: ~10.6 GB (Private Bytes), ~3.2 GB (Working Set)
+- Models Cached: `models/stable-diffusion-v1-5`, `models/sd-controlnet-depth`, `sam_vit_b_01ec64.pth`
+
+## Validation Results
+- Lightweight Tests: 12 Passed, 3 Skipped (Mocked/Heavy)
+- Heavy Perception Tests: 10 Passed
+- Heavy Generation: Verified via E2E run success.
+- Scene JSON: Validated against `docs/scene_schema.json` (PASS)
+- Output Integrity:
+  - `frame_0001_styled.png`: 25,899 bytes (Verified)
+  - `final_video.mp4`: 15,528 bytes (Verified)
+  - `validate_end_to_end.py`: VALIDATION: PASS
+
+## Reproduce
+1. Ensure venv is active and models are in `models/`.
+2. Run: `python -m src.main --mode image --preset fast --input sample_data/sample.jpg --output outputs/integration_test`

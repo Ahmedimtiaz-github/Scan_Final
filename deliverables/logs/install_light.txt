@@ -1,0 +1,40 @@
+﻿Requirement already satisfied: pytest in .\venv\Lib\site-packages (9.0.2)
+Requirement already satisfied: flake8 in .\venv\Lib\site-packages (7.3.0)
+Collecting jsonschema
+  Using cached jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting numpy
+  Using cached numpy-2.4.2-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting Pillow
+  Using cached pillow-12.1.1-cp313-cp313-win_amd64.whl.metadata (9.0 kB)
+Collecting opencv-python-headless
+  Using cached opencv_python_headless-4.13.0.92-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Collecting scipy
+  Using cached scipy-1.17.0-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Requirement already satisfied: colorama>=0.4 in .\venv\Lib\site-packages (from pytest) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in .\venv\Lib\site-packages (from pytest) (2.3.0)
+Requirement already satisfied: packaging>=22 in .\venv\Lib\site-packages (from pytest) (26.0)
+Requirement already satisfied: pluggy<2,>=1.5 in .\venv\Lib\site-packages (from pytest) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in .\venv\Lib\site-packages (from pytest) (2.19.2)
+Requirement already satisfied: mccabe<0.8.0,>=0.7.0 in .\venv\Lib\site-packages (from flake8) (0.7.0)
+Requirement already satisfied: pycodestyle<2.15.0,>=2.14.0 in .\venv\Lib\site-packages (from flake8) (2.14.0)
+Requirement already satisfied: pyflakes<3.5.0,>=3.4.0 in .\venv\Lib\site-packages (from flake8) (3.4.0)
+Collecting attrs>=22.2.0 (from jsonschema)
+  Using cached attrs-25.4.0-py3-none-any.whl.metadata (10 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema)
+  Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema)
+  Using cached referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.25.0 (from jsonschema)
+  Using cached rpds_py-0.30.0-cp313-cp313-win_amd64.whl.metadata (4.2 kB)
+Using cached jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Using cached numpy-2.4.2-cp313-cp313-win_amd64.whl (12.3 MB)
+Using cached pillow-12.1.1-cp313-cp313-win_amd64.whl (7.0 MB)
+Using cached opencv_python_headless-4.13.0.92-cp37-abi3-win_amd64.whl (40.1 MB)
+Using cached scipy-1.17.0-cp313-cp313-win_amd64.whl (36.3 MB)
+Using cached attrs-25.4.0-py3-none-any.whl (67 kB)
+Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+Downloading rpds_py-0.30.0-cp313-cp313-win_amd64.whl (240 kB)
+Installing collected packages: rpds-py, Pillow, numpy, attrs, scipy, referencing, opencv-python-headless, jsonschema-specifications, jsonschema
+
+Successfully installed Pillow-12.1.1 attrs-25.4.0 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 numpy-2.4.2 opencv-python-headless-4.13.0.92 referencing-0.37.0 rpds-py-0.30.0 scipy-1.17.0
